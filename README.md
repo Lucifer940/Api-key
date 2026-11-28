@@ -35,7 +35,9 @@ docker compose up --build          # http://localhost:3000
 ```
 
 - **Web / PWA (`web/index.html`):** Open `http://localhost:3000` (or open `web/index.html` directly) — installable as an offline-ready 3D High-Graphics PWA.
-- **Android App (`android/`):** Open `android/` in Android Studio → **Run** (includes 60 FPS 3D Reactor animation, Hotspot Master Pool, Auto-Reset, All Thinking AI, AES-256-GCM PIN Vault, and `FLAG_SECURE` screenshot shield).
+- **Android APK (`android/` + `.github/workflows/android-apk.yml`):**
+  - **Automatic Cloud APK Build:** Every push, PR, or manual **Actions → Build Android APK → Run workflow** builds & signs `Never-regret-like-your-x-girlfriend-release-signed.apk` + `debug.apk`, uploads them to **GitHub Actions Artifacts (`Never-Regret-Android-APK`)**, and publishes direct 1-tap `.apk` downloads to **GitHub Releases (`latest-apk`)**.
+  - **Local Build:** Run `./scripts/build_apk.sh` or open `android/` in Android Studio → **Run** (includes both Native 3D Compose Hotspot + Embedded 3D WebGL Shader tabs, AES-256-GCM PIN Vault, and `FLAG_SECURE` screenshot shield).
 
 ---
 
