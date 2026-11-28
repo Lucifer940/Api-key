@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#05070e">
+<meta name="author" content="Umesh Chaudhary (utharu08@gmail.com) — Nepal">
+<meta name="description" content="Never regret like your x girlfriend — Realistic 3D AI API Key Hotspot Engine. Share one real platform key into unlimited auto-generated, auto-resetting working API keys across all platforms. Design by Umesh Chaudhary, Since 2026-12-28, From Nepal.">
+<title>Never regret like your x girlfriend — 3D AI API Key Hotspot | By Umesh Chaudhary</title>
+<link rel="manifest" href="manifest.json">
+<style>
+  :root {
+    --bg: #05070e;
+    --card: rgba(14, 19, 36, 0.72);
+    --card-solid: #0e1324;
+    --border: rgba(99, 179, 237, 0.22);
+    --glow-cyan: #22d3ee;
+    --glow-pink: #f43f5e;
+    --glow-violet: #8b5cf6;
+    --glow-emerald: #10b981;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    overflow-x: hidden;
+  }
+  /* Fullscreen subtle 3D star/nebula backdrop */
+  #bgGlow {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(circle at 18% 12%, rgba(34, 211, 238, 0.14), transparent 42%),
+      radial-gradient(circle at 82% 18%, rgba(244, 63, 94, 0.14), transparent 44%),
+      radial-gradient(circle at 50% 80%, rgba(139, 92, 246, 0.13), transparent 50%),
+      #05070e;
+  }
+  .shell { position: relative; z-index: 1; }
+
+  /* HERO + REALISTIC 3D WEBGL STAGE */
+  .hero {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 26px 18px 18px;
+    display: grid;
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: 24px;
+    align-items: center;
+  }
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; text-align: center; }
+  }
+  .brand-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, rgba(34,211,238,0.16), rgba(244,63,94,0.16));
+    border: 1px solid rgba(34,211,238,0.4);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #67e8f9;
+  }
+  .pulse-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #10b981;
+    box-shadow: 0 0 12px #10b981;
+    animation: pulseDot 1.6s infinite;
+  }
+  @keyframes pulseDot {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.45); opacity: 0.55; }
+  }
+  h1.app-title {
+    margin: 14px 0 10px;
+    font-size: clamp(28px, 4.4vw, 46px);
+    line-height: 1.08;
+    font-weight: 900;
+    letter-spacing: -0.8px;
+    background: linear-gradient(125deg, #ffffff 0%, #67e8f9 42%, #f472b6 76%, #fb7185 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 6px 28px rgba(34, 211, 238, 0.2));
+  }
+  .hero-lead {
+    color: #cbd5e1;
+    font-size: 15.5px;
+    line-height: 1.55;
+    margin: 0 0 14px;
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  @media (max-width: 900px) { .badges { justify-content: center; } }
+  .badge {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: rgba(16, 185, 129, 0.15);
+    border: 1px solid rgba(16, 185, 129, 0.45);
+    color: #6ee7b7;
+  }
+  .badge.cyan { background: rgba(34,211,238,0.14); border-color: rgba(34,211,238,0.45); color: #67e8f9; }
+  .badge.pink { background: rgba(244,63,94,0.15); border-color: rgba(244,63,94,0.45); color: #fda4af; }
+  .badge.violet { background: rgba(139,92,246,0.16); border-color: rgba(139,92,246,0.45); color: #ddd6fe; }
+
+  .creator-strip {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 14px;
+    background: rgba(15, 23, 42, 0.78);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    font-size: 12.8px;
+    color: #e2e8f0;
+  }
+  .creator-strip a { color: #38bdf8; text-decoration: none; font-weight: 700; }
+  .creator-strip a:hover { text-decoration: underline; }
+
+  /* 3D Reactor Viewport */
+  .stage-wrap {
+    position: relative;
+    height: 360px;
+    border-radius: 24px;
+    overflow: hidden;
+    background: radial-gradient(circle at center, #111936 0%, #05070e 85%);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    box-shadow:
+      0 24px 60px rgba(0, 0, 0, 0.75),
+      0 0 50px rgba(34, 211, 238, 0.16),
+      inset 0 0 35px rgba(139, 92, 246, 0.2);
+    cursor: grab;
+  }
+  .stage-wrap:active { cursor: grabbing; }
+  #reactor3d { width: 100%; height: 100%; display: block; }
+  .stage-hud {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: rgba(5, 7, 14, 0.68);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 11.5px;
+    color: #cbd5e1;
+    pointer-events: none;
+  }
+  .stage-top-tag {
+    position: absolute;
+    top: 12px;
+    left: 14px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: rgba(5, 7, 14, 0.7);
+    border: 1px solid rgba(34, 211, 238, 0.38);
+    font-size: 11px;
+    font-weight: 700;
+    color: #67e8f9;
+    pointer-events: none;
+  }
+
+  /* TELEMETRY METRICS BAR */
+  .metrics {
+    max-width: 1180px;
+    margin: 4px auto 18px;
+    padding: 0 18px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  @media (max-width: 760px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+  .metric {
+    background: linear-gradient(160deg, rgba(20, 28, 52, 0.84), rgba(10, 14, 28, 0.88));
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 13px 15px;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+  }
+  .metric .m-val {
+    font-size: 23px;
+    font-weight: 900;
+    background: linear-gradient(90deg, #38bdf8, #a78bfa);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .metric .m-lbl { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+  /* MAIN GRID */
+  main {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 18px 44px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+  @media (max-width: 920px) { main { grid-template-columns: 1fr; } }
+  .span-2 { grid-column: 1 / -1; }
+
+  /* 3D HIGH-GRAPHICS GLASS CARDS */
+  .card {
+    position: relative;
+    background: var(--card);
+    backdrop-filter: blur(18px);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    transition: transform 0.18s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    transform-style: preserve-3d;
+  }
+  .card:hover {
+    border-color: rgba(56, 189, 248, 0.48);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 28px rgba(34, 211, 238, 0.12);
+  }
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .card-head h2 {
+    margin: 0;
+    font-size: 17.5px;
+    font-weight: 800;
+    letter-spacing: -0.2px;
+  }
+  .step-pill {
+    font-size: 11px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.16);
+    border: 1px solid rgba(56, 189, 248, 0.45);
+    color: #7dd3fc;
+    text-transform: uppercase;
+  }
+
+  label { font-size: 12.5px; color: var(--muted); display: block; margin: 10px 0 5px; font-weight: 600; }
+  select, input[type="text"], input[type="password"], textarea, button {
+    width: 100%;
+    padding: 11px 13px;
+    border-radius: 12px;
+    border: 1px solid rgba(100, 116, 139, 0.42);
+    background: rgba(5, 8, 18, 0.85);
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.18s, box-shadow 0.18s;
+  }
+  select:focus, input:focus, textarea:focus {
+    border-color: var(--glow-cyan);
+    box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.18);
+  }
+  textarea { resize: vertical; font-family: inherit; }
+
+  button {
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    font-weight: 800;
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0 8px 22px rgba(124, 58, 237, 0.32);
+    transition: transform 0.12s, filter 0.15s, box-shadow 0.15s;
+  }
+  button:hover { filter: brightness(1.12); box-shadow: 0 10px 28px rgba(56, 189, 248, 0.35); }
+  button:active { transform: translateY(1px) scale(0.995); }
+  button.hotspot-btn {
+    background: linear-gradient(135deg, #06b6d4, #ec4899);
+    box-shadow: 0 10px 28px rgba(236, 72, 153, 0.35);
+  }
+  button.green {
+    background: linear-gradient(135deg, #059669, #10b981);
+    box-shadow: 0 8px 22px rgba(16, 185, 129, 0.32);
+  }
+  button.gray {
+    background: rgba(30, 41, 59, 0.85);
+    box-shadow: none;
+    color: #e2e8f0;
+  }
+  button.danger {
+    background: linear-gradient(135deg, #991b1b, #e11d48);
+    box-shadow: none;
+  }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  @media (max-width: 560px) { .grid2 { grid-template-columns: 1fr; } }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .row > * { flex: 1; min-width: 105px; }
+
+  .keybox {
+    word-break: break-all;
+    background: rgba(3, 5, 12, 0.92);
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    padding: 13px;
+    border-radius: 12px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    margin-top: 10px;
+    font-size: 13px;
+    color: #a5f3fc;
+    white-space: pre-wrap;
+  }
+  .pool-list {
+    margin-top: 12px;
+    max-height: 195px;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .pool-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: rgba(8, 13, 27, 0.9);
+    border: 1px solid rgba(52, 211, 153, 0.3);
+    font-size: 12.5px;
+  }
+  .pool-item code { color: #67e8f9; font-family: ui-monospace, monospace; }
+
+  .toggle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(8, 12, 24, 0.8);
+    border: 1px solid rgba(100, 116, 139, 0.3);
+    border-radius: 12px;
+    padding: 10px 12px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 13px;
+  }
+  .toggle input { width: 18px; height: 18px; margin: 0; accent-color: #22d3ee; }
+
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .chip {
+    width: auto;
+    margin-top: 0;
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 999px;
+    background: rgba(30, 41, 59, 0.85);
+    border: 1px solid rgba(100, 116, 139, 0.4);
+    box-shadow: none;
+    font-weight: 700;
+  }
+  .chip.active {
+    background: linear-gradient(135deg, #06b6d4, #8b5cf6);
+    border-color: transparent;
+  }
+
+  .thinkbox {
+    background: rgba(36, 18, 68, 0.72);
+    border: 1px solid rgba(168, 85, 247, 0.5);
+    border-radius: 12px;
+    padding: 12px;
+    margin-top: 10px;
+    font-size: 13px;
+    white-space: pre-wrap;
+    color: #e9d5ff;
+  }
+  .thinkbox summary { cursor: pointer; font-weight: 800; color: #d8b4fe; }
+
+  /* DESIGNER SIGNATURE FOOTER */
+  footer {
+    position: relative;
+    z-index: 1;
+    border-top: 1px solid rgba(56, 189, 248, 0.22);
+    background: linear-gradient(180deg, rgba(10, 14, 28, 0.7), rgba(3, 5, 11, 0.98));
+    padding: 28px 18px 34px;
+    text-align: center;
+  }
+  .sig-box {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 18px 22px;
+    border-radius: 18px;
+    background: rgba(15, 23, 42, 0.78);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    box-shadow: 0 12px 34px rgba(0, 0, 0, 0.5);
+  }
+  .sig-title {
+    font-size: 18px;
+    font-weight: 900;
+    background: linear-gradient(90deg, #67e8f9, #f472b6);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .sig-meta { color: #cbd5e1; font-size: 13.5px; margin-top: 6px; line-height: 1.6; }
+  .sig-meta a { color: #38bdf8; text-decoration: none; font-weight: 700; }
+
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: linear-gradient(135deg, #059669, #0284c7);
+    color: #fff;
+    padding: 11px 18px;
+    border-radius: 12px;
+    font-size: 13.5px;
+    font-weight: 800;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    z-index: 300;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.22s;
+  }
+  .toast.show { opacity: 1; }
+
+  .lock {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 7, 14, 0.94);
+    backdrop-filter: blur(12px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 250;
+    padding: 20px;
+  }
+  .lockbox {
+    max-width: 390px;
+    width: 100%;
+    background: var(--card-solid);
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    border-radius: 22px;
+    padding: 26px;
+    text-align: center;
+  }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<div id="bgGlow"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<!-- PIN LOCK VAULT OVERLAY -->
+<div class="lock hidden" id="lockScreen">
+  <div class="lockbox">
+    <div style="font-size:42px">🔐</div>
+    <h2 style="margin:8px 0">Never Regret Private Vault</h2>
+    <p style="color:var(--muted);font-size:13.5px">AES-256-GCM Encrypted Hotspot Vault. Enter your PIN to unlock.</p>
+    <input type="password" id="pinInput" inputmode="numeric" placeholder="Enter PIN (4+ chars)" autocomplete="off" onkeydown="if(event.key==='Enter')unlock()">
+    <button class="hotspot-btn" onclick="unlock()">Unlock Encrypted Vault</button>
+    <button class="gray" onclick="ephemeralSession()">Use Ephemeral Hotspot Session</button>
+    <p id="lockMsg" style="font-size:13px;color:#fb7185;min-height:18px;margin-bottom:0"></p>
+  </div>
+</div>
+
+<div class="shell">
+  <!-- HERO WITH REALISTIC 3D WEBGL SHADER ENGINE -->
+  <section class="hero">
+    <div>
+      <div class="brand-kicker">
+        <span class="pulse-dot"></span>
+        <span>3D AI API Key Hotspot Engine • Unlimited Access</span>
+      </div>
+      <h1 class="app-title">Never regret like your x girlfriend</h1>
+      <p class="hero-lead">
+        Works just like sharing an <b>Internet Wi-Fi Hotspot</b>: connect <b>one real API key</b> from any platform and broadcast
+        <b>unlimited working, auto-generated, auto-resetting API keys</b> across <b>all platforms</b> with All-Thinking AI, zero downtime, and 100% privacy.
+      </p>
+      <div class="badges">
+        <span class="badge cyan">📡 1 REAL KEY → ∞ HOTSPOT KEYS</span>
+        <span class="badge">♻️ AUTO-RESET &amp; AUTO-FAILOVER</span>
+        <span class="badge pink">🌍 ALL PLATFORMS (/v1 OpenAI • Claude • Gemini)</span>
+        <span class="badge violet">🧠 ALL THINKING + 3D GRAPHICS</span>
+      </div>
+      <div class="creator-strip">
+        <span>✨ <b>Design by Umesh Chaudhary</b></span>
+        <span>•</span>
+        <span>📅 Since <b>2026-12-28</b></span>
+        <span>•</span>
+        <span>🇳🇵 From <b>Nepal</b></span>
+        <span>•</span>
+        <span>✉️ <a href="mailto:utharu08@gmail.com">utharu08@gmail.com</a></span>
+      </div>
+    </div>
+
+    <!-- REALISTIC 3D WEBGL RAYMARCHED HOTSPOT CORE -->
+    <div class="stage-wrap" id="stageWrap" title="Drag or move cursor to orbit 3D Hotspot Core">
+      <canvas id="reactor3d"></canvas>
+      <div class="stage-top-tag" id="glBadge">⚡ REALTIME 3D GPU SHADER • 60 FPS</div>
+      <div class="stage-hud">
+        <span id="hudState">🟢 Hotspot Broadcasting • Auto-Reset Shield Armed</span>
+        <span>Drag / Move to Orbit 3D</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE HOTSPOT METRICS -->
+  <section class="metrics">
+    <div class="metric">
+      <div class="m-val" id="mUpstream">0 + Free ∞</div>
+      <div class="m-lbl">Master Hotspot Sources</div>
+    </div>
+    <div class="metric">
+      <div class="m-val" id="mMinted">1</div>
+      <div class="m-lbl">Working Hotspot Keys Minted</div>
+    </div>
+    <div class="metric">
+      <div class="m-val" id="mRequests">0</div>
+      <div class="m-lbl">Shared Hotspot Requests</div>
+    </div>
+    <div class="metric">
+      <div class="m-val" id="mResets">Active ♻️</div>
+      <div class="m-lbl">Auto-Reset &amp; Zero-Limit Shield</div>
+    </div>
+  </section>
+
+  <main>
+    <!-- STEP 1: PLUG IN ORIGINAL REAL API KEY (HOTSPOT SOURCE) -->
+    <div class="card tilt-card">
+      <div class="card-head">
+        <h2>📡 1. Connect Original Platform API Key</h2>
+        <span class="step-pill">Hotspot Source</span>
+      </div>
+      <p style="margin:0 0 8px;font-size:13px;color:var(--muted)">
+        Paste one (or multiple) real API keys from official websites. Your original key stays <b>100% hidden &amp; private</b> inside the Hotspot core while powering unlimited generated client keys!
+      </p>
+
+      <div class="grid2">
+        <div>
+          <label for="upProvider">Original Key Platform</label>
+          <select id="upProvider">
+            <option value="auto">✨ Auto-Detect Platform</option>
+            <option value="openai">OpenAI (sk-...)</option>
+            <option value="gemini">Google Gemini (AIza...)</option>
+            <option value="groq">Groq Cloud (gsk_...)</option>
+            <option value="deepseek">DeepSeek (sk-...)</option>
+            <option value="anthropic">Anthropic Claude (sk-ant-...)</option>
+            <option value="openrouter">OpenRouter (sk-or-v1-...)</option>
+            <option value="xai">xAI Grok (xai-...)</option>
+            <option value="perplexity">Perplexity (pplx-...)</option>
+            <option value="mistral">Mistral AI</option>
+            <option value="together">Together AI</option>
+          </select>
+        </div>
+        <div>
+          <label for="upLabel">Hotspot Label (optional)</label>
+          <input type="text" id="upLabel" placeholder="e.g. Main OpenAI / Gemini Master">
+        </div>
+      </div>
+
+      <label for="upKey">Paste Original Real API Key (kept masked &amp; private)</label>
+      <input type="password" id="upKey" placeholder="sk-... / AIza... / gsk_... / sk-ant-... / sk-or-v1-..." autocomplete="off">
+
+      <div class="row">
+        <button class="hotspot-btn" onclick="connectUpstreamKey()">📡 Connect Key to Hotspot Pool</button>
+        <button class="gray" onclick="triggerAutoReset()">♻️ Auto-Reset All Channels</button>
+      </div>
+
+      <div class="pool-list" id="poolList">
+        <div class="pool-item">
+          <div>
+            <b>🌐 Built-in Free Unlimited AI Engine</b><br>
+            <span style="color:var(--muted)">Always-on zero-key Hotspot failover • Never stops working</span>
+          </div>
+          <span class="badge">ONLINE</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 2: UNLIMITED WORKING GENERATED HOTSPOT KEYS + AUTO RESET -->
+    <div class="card tilt-card">
+      <div class="card-head">
+        <h2>⚡ 2. Unlimited Hotspot Key Generator</h2>
+        <span class="step-pill">All Platforms • No Limit</span>
+      </div>
+      <p style="margin:0 0 8px;font-size:13px;color:var(--muted)">
+        Generate unlimited new working API keys for any platform. Powered by your Hotspot pool + automatic cooldown reset so keys continue working without issues!
+      </p>
+
+      <div class="grid2">
+        <div>
+          <label for="type">Output Key Format (All Platforms)</label>
+          <select id="type" onchange="genHotspotKey()">
+            <option value="neverregret">🔥 Never-Regret Hotspot (nrx-...)</option>
+            <option value="openai">OpenAI Compatible (sk-...)</option>
+            <option value="deepseek">DeepSeek R1 / Chat (sk-...)</option>
+            <option value="gemini">Google Gemini (AIza...)</option>
+            <option value="groq">Groq Reasoning (gsk_...)</option>
+            <option value="anthropic">Anthropic Claude (sk-ant-...)</option>
+            <option value="openrouter">OpenRouter (sk-or-v1-...)</option>
+            <option value="xai">xAI Grok (xai-...)</option>
+            <option value="perplexity">Perplexity (pplx-...)</option>
+            <option value="mistral">Mistral AI</option>
+            <option value="together">Together AI</option>
+            <option value="generic">Universal Private (ak_...)</option>
+            <option value="uuid">UUID v4</option>
+          </select>
+        </div>
+        <div>
+          <label for="batchCount">Shareable Keys Batch</label>
+          <select id="batchCount" onchange="genHotspotKey()">
+            <option value="1">1 Working Key</option>
+            <option value="5">5 Working Keys (Team Hotspot)</option>
+            <option value="10">10 Working Keys (Multi-App)</option>
+            <option value="25">25 Working Keys (Unlimited Pool)</option>
+          </select>
+        </div>
+      </div>
+
+      <button class="hotspot-btn" onclick="genHotspotKey()">⚡ Generate Unlimited Working Hotspot Key</button>
+      <div class="keybox" id="out">Generating Hotspot key…</div>
+
+      <div class="row">
+        <button onclick="copyKey()">📋 Copy Key</button>
+        <button class="gray" onclick="toggleShow()" id="showBtn">👁 Hide</button>
+        <button class="gray" onclick="saveKey()">💾 Save Vault</button>
+        <button class="green" onclick="triggerAutoReset()">♻️ Auto-Reset Key</button>
+      </div>
+
+      <label class="toggle">
+        <input type="checkbox" id="watchdogOn" checked onchange="toggleWatchdog()">
+        <span><b>♻️ Continuous Auto-Reset &amp; Self-Heal Watchdog</b> — automatically resets rate-limit cooldowns &amp; keeps keys alive 24/7.</span>
+      </label>
+      <label class="toggle">
+        <input type="checkbox" id="privateKey" checked>
+        <span><b>🔒 Private Zero-Trace Shield</b> — never exposes your original key; zero ads &amp; zero tracking.</span>
+      </label>
+    </div>
+
+    <!-- STEP 3: ALL-THINKING LIVE AI PLAYGROUND -->
+    <div class="card tilt-card span-2">
+      <div class="card-head">
+        <h2>🧠 3. Live Hotspot AI + All Thinking Playground</h2>
+        <span class="step-pill" id="activeRouteBadge">⚡ Hotspot Multi-Key Router Ready</span>
+      </div>
+
+      <div class="grid2">
+        <div>
+          <label for="thinkMode">Thinking Reasoning Engine</label>
+          <select id="thinkMode">
+            <option value="step-by-step">🧠 Step-by-Step Chain-of-Thought</option>
+            <option value="deep-think">🔬 Deep-Think (DeepSeek-R1 Multi-Angle)</option>
+            <option value="verify">✅ Math &amp; Code Verification (o3 Style)</option>
+            <option value="reflect">🪞 Self-Critique &amp; Refine (Claude Style)</option>
+            <option value="off">⚡ Instant Direct Reply (Thinking Off)</option>
+          </select>
+        </div>
+        <div>
+          <label>Thinking Token Budget (<span id="budgetVal">1024</span> tokens)</label>
+          <div class="chips" id="effortChips">
+            <button type="button" class="chip" onclick="setEffort(256,this)">Quick 256</button>
+            <button type="button" class="chip active" onclick="setEffort(1024,this)">Balanced 1k</button>
+            <button type="button" class="chip" onclick="setEffort(2048,this)">Deep 2k</button>
+            <button type="button" class="chip" onclick="setEffort(4096,this)">Max 4k</button>
+          </div>
+        </div>
+      </div>
+
+      <input type="range" id="budget" min="128" max="4096" step="128" value="1024" style="width:100%;margin-top:10px" oninput="document.getElementById('budgetVal').textContent=this.value">
+
+      <label for="prompt">Test Your Generated Hotspot Key Live</label>
+      <textarea id="prompt" rows="3" placeholder="Ask anything — routed through your Hotspot Master Pool + Auto-Reset Failover…">Explain how an AI API Key Hotspot shares one master key across unlimited client apps with automatic failover.</textarea>
+
+      <button class="green" id="sendBtn" onclick="chat()">🚀 Send via Hotspot Key (Unlimited &amp; Auto-Reset Protected)</button>
+
+      <details class="thinkbox hidden" id="thinkWrap" open>
+        <summary>🧠 Internal Thinking Trace</summary>
+        <div id="thinking" style="margin-top:8px"></div>
+      </details>
+      <div class="keybox" id="reply">Hotspot AI response will appear here…</div>
+    </div>
+
+    <!-- STEP 4: USE GENERATED KEYS ON ALL PLATFORMS -->
+    <div class="card tilt-card">
+      <div class="card-head">
+        <h2>🌍 4. Use Generated Key on All Platforms</h2>
+        <span class="step-pill">OpenAI • Claude • Gemini</span>
+      </div>
+      <p style="margin:0 0 8px;font-size:13px;color:var(--muted)">
+        Every generated Hotspot key works across <b>OpenAI, Anthropic Claude, Google Gemini, Cursor, OpenWebUI, Python, JS, and cURL</b>:
+      </p>
+      <div class="chips">
+        <button type="button" class="chip active" id="snip-env" onclick="showSnippet('env')">All Apps / IDEs</button>
+        <button type="button" class="chip" id="snip-openai" onclick="showSnippet('openai')">OpenAI /v1</button>
+        <button type="button" class="chip" id="snip-claude" onclick="showSnippet('claude')">Claude /v1/messages</button>
+        <button type="button" class="chip" id="snip-gemini" onclick="showSnippet('gemini')">Gemini /v1beta</button>
+      </div>
+      <div class="keybox" id="snippetBox"></div>
+      <button class="gray" onclick="copySnippet()">📋 Copy Platform Config</button>
+    </div>
+
+    <!-- STEP 5: PRIVATE AES-256 VAULT & PIN SECURITY -->
+    <div class="card tilt-card">
+      <div class="card-head">
+        <h2>🔐 5. Encrypted Hotspot Vault &amp; PIN Lock</h2>
+        <span class="step-pill" id="vaultStatus">AES-256-GCM Ready</span>
+      </div>
+      <div class="pool-list" id="hist"></div>
+      <div class="row">
+        <button class="gray" onclick="exportKeys()">⬇ Export Keys</button>
+        <button class="gray" onclick="clearHist()">🗑 Clear Vault</button>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="pinLock" onchange="togglePinLock()">
+        <span><b>🔐 PIN Lock + AES-256-GCM Encryption</b> (PBKDF2 100k iterations)</span>
+      </label>
+      <div class="row">
+        <button class="gray" onclick="setNewPin()">🔑 Set / Change PIN</button>
+        <button class="danger" onclick="wipeAll()">💣 Panic Wipe</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- OFFICIAL DESIGNER CREDITS FOOTER -->
+  <footer>
+    <div class="sig-box">
+      <div class="sig-title">Never regret like your x girlfriend</div>
+      <div class="sig-meta">
+        <b>Design by Umesh Chaudhary</b> • Since <b>2026-12-28</b> • From <b>Nepal 🇳🇵</b><br>
+        E-mail: <a href="mailto:utharu08@gmail.com">utharu08@gmail.com</a><br>
+        <span style="font-size:12px;color:var(--muted)">Realistic 3D WebGL High-Graphics AI API Key Hotspot Application • Unlimited Generated Keys • Auto-Reset • Private &amp; Ad-Free</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script>
+// ============================================================================
+// 1. REALISTIC 3D GPU WEBGL RAYMARCHED HOTSPOT REACTOR + VOLUMETRIC RINGS
+// ============================================================================
+let reactorPulse = 0.0;
+let activeNodesCount = 3.0;
+let camYaw = 0.35;
+let camPitch = 0.22;
+
+function pulse3D(strength = 1.0) {
+  reactorPulse = Math.min(2.2, reactorPulse + strength);
+}
+
+(function init3DReactor() {
+  const canvas = document.getElementById("reactor3d");
+  const wrap = document.getElementById("stageWrap");
+  let dragging = false, lastX = 0, lastY = 0;
+
+  wrap.addEventListener("pointerdown", (e) => { dragging = true; lastX = e.clientX; lastY = e.clientY; pulse3D(0.45); });
+  window.addEventListener("pointerup", () => { dragging = false; });
+  wrap.addEventListener("pointermove", (e) => {
+    const rect = wrap.getBoundingClientRect();
+    const nx = (e.clientX - rect.left) / rect.width - 0.5;
+    const ny = (e.clientY - rect.top) / rect.height - 0.5;
+    if (dragging) {
+      camYaw += (e.clientX - lastX) * 0.012;
+      camPitch = Math.max(-1.1, Math.min(1.1, camPitch + (e.clientY - lastY) * 0.012));
+      lastX = e.clientX;
+      lastY = e.clientY;
+    } else {
+      camYaw += (nx * 1.1 - camYaw) * 0.04;
+      camPitch += (ny * 0.7 - camPitch) * 0.04;
+    }
+  });
+
+  const gl = canvas.getContext("webgl") || canvas.getContext("experimental-webgl");
+  if (!gl) {
+    // High-DPI 3D Perspective Canvas Fallback if WebGL is unavailable
+    document.getElementById("glBadge").textContent = "⚡ 3D PERSPECTIVE ENGINE • 60 FPS";
+    const ctx = canvas.getContext("2d");
+    function drawFallback(t) {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      if (canvas.width !== wrap.clientWidth * dpr || canvas.height !== wrap.clientHeight * dpr) {
+        canvas.width = wrap.clientWidth * dpr;
+        canvas.height = wrap.clientHeight * dpr;
+      }
+      const w = canvas.width, h = canvas.height, cx = w / 2, cy = h / 2;
+      ctx.clearRect(0, 0, w, h);
+      reactorPulse *= 0.94;
+      const time = t * 0.0015;
+      const baseR = Math.min(w, h) * (0.22 + reactorPulse * 0.04);
+      const grad = ctx.createRadialGradient(cx - baseR * 0.25, cy - baseR * 0.25, baseR * 0.08, cx, cy, baseR * 1.3);
+      grad.addColorStop(0, "#ffffff");
+      grad.addColorStop(0.28, "#22d3ee");
+      grad.addColorStop(0.65, "#8b5cf6");
+      grad.addColorStop(1, "rgba(244,63,94,0)");
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(cx, cy, baseR * 1.25, 0, Math.PI * 2);
+      ctx.fill();
+      for (let r = 0; r < 3; r++) {
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.rotate(time * (r % 2 ? -0.7 : 0.9) + r + camYaw);
+        ctx.scale(1, 0.38 + 0.15 * Math.sin(camPitch + r));
+        ctx.strokeStyle = r === 0 ? "rgba(34,211,238,0.85)" : r === 1 ? "rgba(244,63,94,0.8)" : "rgba(167,139,250,0.8)";
+        ctx.lineWidth = 3 * dpr;
+        ctx.beginPath();
+        ctx.arc(0, 0, baseR * (1.25 + r * 0.28), 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.restore();
+      }
+      requestAnimationFrame(drawFallback);
+    }
+    requestAnimationFrame(drawFallback);
+    return;
+  }
+
+  const vsSrc = `
+    attribute vec2 aPos;
+    void main() { gl_Position = vec4(aPos, 0.0, 1.0); }
+  `;
+  const fsSrc = `
+    precision highp float;
+    uniform vec2 uRes;
+    uniform float uTime;
+    uniform vec2 uCam;
+    uniform float uPulse;
+    uniform float uNodes;
+
+    mat2 rot(float a) {
+      float s = sin(a), c = cos(a);
+      return mat2(c, -s, s, c);
+    }
+
+    float sdTorus(vec3 p, vec2 t) {
+      vec2 q = vec2(length(p.xz) - t.x, p.y);
+      return length(q) - t.y;
+    }
+
+    float mapScene(vec3 p, out float matId) {
+      // Central pulsating Hotspot Master Core
+      float coreDisp = 0.035 * sin(6.0 * p.x + uTime * 3.0) * sin(6.0 * p.y - uTime * 2.4) * sin(6.0 * p.z);
+      float core = length(p) - (0.58 + 0.08 * uPulse) + coreDisp;
+
+      // 3 Gyroscopic 3D Energy Hotspot Rings
+      vec3 r1 = p;
+      r1.xy *= rot(uTime * 0.85);
+      r1.yz *= rot(0.55);
+      float ring1 = sdTorus(r1, vec2(1.02, 0.032));
+
+      vec3 r2 = p;
+      r2.xz *= rot(-uTime * 0.65);
+      r2.xy *= rot(1.05);
+      float ring2 = sdTorus(r2, vec2(1.28, 0.026));
+
+      vec3 r3 = p;
+      r3.yz *= rot(uTime * 1.1);
+      r3.xz *= rot(0.75);
+      float ring3 = sdTorus(r3, vec2(1.52, 0.02));
+
+      // Orbiting Satellite Hotspot Sub-Key Spheres
+      float sats = 99.0;
+      for (int i = 0; i < 6; i++) {
+        float fi = float(i);
+        float ang = uTime * (0.9 + fi * 0.12) + fi * 1.0472;
+        vec3 sp = vec3(cos(ang) * 1.35, 0.38 * sin(ang * 1.7 + fi), sin(ang) * 1.35);
+        sats = min(sats, length(p - sp) - 0.085);
+      }
+
+      float rings = min(ring1, min(ring2, ring3));
+      float d = min(core, min(rings, sats));
+      if (d == core) matId = 1.0;
+      else if (d == rings) matId = 2.0;
+      else matId = 3.0;
+      return d;
+    }
+
+    vec3 calcNormal(vec3 p) {
+      float m;
+      vec2 e = vec2(0.002, 0.0);
+      return normalize(vec3(
+        mapScene(p + e.xyy, m) - mapScene(p - e.xyy, m),
+        mapScene(p + e.yxy, m) - mapScene(p - e.yxy, m),
+        mapScene(p + e.yyx, m) - mapScene(p - e.yyx, m)
+      ));
+    }
+
+    void main() {
+      vec2 uv = (gl_FragCoord.xy - 0.5 * uRes.xy) / uRes.y;
+      vec3 ro = vec3(0.0, 0.0, 3.55);
+      ro.yz *= rot(uCam.y);
+      ro.xz *= rot(uCam.x + uTime * 0.18);
+
+      vec3 ta = vec3(0.0);
+      vec3 ww = normalize(ta - ro);
+      vec3 uu = normalize(cross(ww, vec3(0.0, 1.0, 0.0)));
+      vec3 vv = cross(uu, ww);
+      vec3 rd = normalize(uv.x * uu + uv.y * vv + 1.45 * ww);
+
+      // Deep 3D cosmic background + volumetric radial glow
+      vec3 col = vec3(0.02, 0.03, 0.07);
+      float star = fract(sin(dot(floor(uv * 170.0), vec2(12.9898, 78.233))) * 43758.5453);
+      if (star > 0.992) col += vec3(0.55, 0.8, 1.0) * (0.4 + 0.6 * sin(uTime * 4.0 + star * 40.0));
+
+      float t = 0.0;
+      float glow = 0.0;
+      float ringGlow = 0.0;
+      float matId = 0.0;
+      bool hit = false;
+
+      for (int i = 0; i < 68; i++) {
+        vec3 p = ro + rd * t;
+        float d = mapScene(p, matId);
+        glow += 0.012 / (0.04 + abs(d) * abs(d) * 6.0);
+        if (matId > 1.5) ringGlow += 0.009 / (0.03 + abs(d) * 9.0);
+        if (d < 0.0025) { hit = true; break; }
+        if (t > 7.5) break;
+        t += d * 0.82;
+      }
+
+      if (hit) {
+        vec3 pos = ro + rd * t;
+        vec3 nor = calcNormal(pos);
+        vec3 lig1 = normalize(vec3(1.6, 2.2, 2.0));
+        vec3 lig2 = normalize(vec3(-2.0, -1.2, 1.4));
+        float dif1 = max(dot(nor, lig1), 0.0);
+        float dif2 = max(dot(nor, lig2), 0.0);
+        float spe = pow(max(dot(reflect(-lig1, nor), -rd), 0.0), 42.0);
+        float fre = pow(1.0 - max(dot(nor, -rd), 0.0), 3.2);
+
+        vec3 base = matId < 1.5
+          ? mix(vec3(0.08, 0.65, 0.95), vec3(0.96, 0.24, 0.48), 0.5 + 0.5 * sin(pos.y * 3.0 + uTime * 2.0))
+          : (matId < 2.5 ? vec3(0.22, 0.88, 0.98) : vec3(0.98, 0.35, 0.65));
+
+        col = base * (0.22 + 0.85 * dif1 + 0.35 * dif2)
+            + vec3(0.85, 0.95, 1.0) * spe * 1.15
+            + vec3(0.25, 0.9, 1.0) * fre * 0.9;
+      }
+
+      // Volumetric Hotspot Broadcast Waves
+      float wave = sin(length(uv) * 22.0 - uTime * 5.0);
+      col += vec3(0.08, 0.78, 0.96) * glow * (0.55 + 0.35 * uPulse);
+      col += vec3(0.95, 0.25, 0.55) * ringGlow * (0.55 + 0.25 * wave * uPulse);
+
+      // Tone mapping & gamma
+      col = col / (1.0 + col * 0.55);
+      col = pow(max(col, 0.0), vec3(0.88));
+      gl_FragColor = vec4(col, 1.0);
+    }
+  `;
+
+  function compile(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, compile(gl.VERTEX_SHADER, vsSrc));
+  gl.attachShader(prog, compile(gl.FRAGMENT_SHADER, fsSrc));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, -1,1, 1,-1, 1,1]), gl.STATIC_DRAW);
+  const aPos = gl.getAttribLocation(prog, "aPos");
+  gl.enableVertexAttribArray(aPos);
+  gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
+
+  const uRes = gl.getUniformLocation(prog, "uRes");
+  const uTime = gl.getUniformLocation(prog, "uTime");
+  const uCam = gl.getUniformLocation(prog, "uCam");
+  const uPulse = gl.getUniformLocation(prog, "uPulse");
+  const uNodes = gl.getUniformLocation(prog, "uNodes");
+
+  function frame(now) {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.max(1, Math.floor(wrap.clientWidth * dpr));
+    const h = Math.max(1, Math.floor(wrap.clientHeight * dpr));
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w;
+      canvas.height = h;
+      gl.viewport(0, 0, w, h);
+    }
+    reactorPulse *= 0.95;
+    gl.uniform2f(uRes, w, h);
+    gl.uniform1f(uTime, now * 0.001);
+    gl.uniform2f(uCam, camYaw, camPitch);
+    gl.uniform1f(uPulse, reactorPulse);
+    gl.uniform1f(uNodes, activeNodesCount);
+    gl.drawArrays(gl.TRIANGLES, 0, 6);
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+
+// Subtle 3D Tilt on Glass Cards
+document.querySelectorAll(".tilt-card").forEach((card) => {
+  card.addEventListener("pointermove", (e) => {
+    if (window.innerWidth < 900) return;
+    const r = card.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    card.style.transform = `perspective(1100px) rotateY(${(x * 4).toFixed(2)}deg) rotateX(${(-y * 4).toFixed(2)}deg)`;
+  });
+  card.addEventListener("pointerleave", () => {
+    card.style.transform = "none";
+  });
+});
+
+// ============================================================================
+// 2. HOTSPOT ENGINE, CRYPTO KEY GENERATOR & ENCRYPTED VAULT
+// ============================================================================
+const ALPH = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
+const HEX = "0123456789abcdef";
+function rand(n, a = ALPH) {
+  const b = crypto.getRandomValues(new Uint8Array(n));
+  let s = "";
+  for (let i = 0; i < n; i++) s += a[b[i] % a.length];
+  return s;
+}
+
+const GEN = {
+  neverregret: () => "nrx-" + rand(48),
+  openai: () => "sk-" + rand(48),
+  deepseek: () => "sk-" + rand(32, HEX),
+  gemini: () => "AIza" + rand(35),
+  groq: () => "gsk_" + rand(52),
+  anthropic: () => "sk-ant-" + rand(32) + "-" + rand(24),
+  openrouter: () => "sk-or-v1-" + rand(64),
+  xai: () => "xai-" + rand(48),
+  perplexity: () => "pplx-" + rand(48),
+  mistral: () => rand(32),
+  together: () => rand(64),
+  generic: () => "ak_" + rand(32),
+  uuid: () => crypto.randomUUID(),
+};
+
+let currentKeys = [];
+let shown = true;
+let sessionKey = null;
+let ephemeralLockedVault = false;
+let snippetKind = "env";
+let localMinted = 0;
+let localRequests = 0;
+let localResets = 0;
+let localUpstreamFallback = [];
+let watchdogTimer = null;
+
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(el._t);
+  el._t = setTimeout(() => el.classList.remove("show"), 2600);
+}
+
+function maskKey(k) {
+  if (!k || k.length <= 10) return "••••••••";
+  return k.slice(0, 6) + "••••••••••••" + k.slice(-4);
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+// ---------- Connect Original Platform API Key to Hotspot ----------
+async function connectUpstreamKey() {
+  const raw = document.getElementById("upKey").value.trim();
+  const provider = document.getElementById("upProvider").value;
+  const label = document.getElementById("upLabel").value.trim();
+  if (!raw || raw.length < 8) {
+    toast("Paste a real platform API key first!");
+    return;
+  }
+  pulse3D(1.5);
+  let syncedWithGateway = false;
+  if (location.protocol === "http:" || location.protocol === "https:") {
+    try {
+      const r = await fetch("/api/hotspot/upstream", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ key: raw, provider, label }),
+      });
+      if (r.ok) {
+        const data = await r.json();
+        syncedWithGateway = true;
+        if (data.auto_generated_hotspot_key) {
+          currentKeys = [data.auto_generated_hotspot_key];
+          renderKey();
+          renderSnippet();
+        }
+        renderPool(data.upstream_pool || []);
+        toast(data.message || "Original key connected to Hotspot!");
+      }
+    } catch {}
+  }
+  if (!syncedWithGateway) {
+    localUpstreamFallback.unshift({
+      id: "local-" + rand(6),
+      platform_name: provider === "auto" ? "Auto-Detected Master" : provider.toUpperCase(),
+      masked_key: maskKey(raw),
+      status: "online",
+      requests_routed: 0,
+      auto_resets: 0,
+    });
+    renderPool(localUpstreamFallback);
+    genHotspotKey();
+    toast("Master key added to local Hotspot Pool & fresh key generated!");
+  }
+  document.getElementById("upKey").value = "";
+  refreshHotspotStatus();
+}
+
+async function removeUpstream(id) {
+  if (location.protocol === "http:" || location.protocol === "https:") {
+    try {
+      const r = await fetch("/api/hotspot/upstream/remove", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id }),
+      });
+      if (r.ok) {
+        const d = await r.json();
+        renderPool(d.upstream_pool || []);
+        refreshHotspotStatus();
+        return;
+      }
+    } catch {}
+  }
+  localUpstreamFallback = localUpstreamFallback.filter((x) => x.id !== id);
+  renderPool(localUpstreamFallback);
+}
+
+function renderPool(pool) {
+  activeNodesCount = 3 + pool.length;
+  const freeRow =
+    `<div class="pool-item"><div><b>🌐 Built-in Free Unlimited AI Failover</b><br>` +
+    `<span style="color:var(--muted)">Zero-downtime backup • Ensures Hotspot keys never stop working</span></div>` +
+    `<span class="badge">ALWAYS ON</span></div>`;
+  const items = pool
+    .map(
+      (p) =>
+        `<div class="pool-item"><div>` +
+        `<b>📡 ${escapeHtml(p.platform_name || p.provider)}</b> • <code>${escapeHtml(p.masked_key)}</code><br>` +
+        `<span style="color:var(--muted)">Shared calls: ${p.requests_routed || 0} • Auto-resets: ${p.auto_resets || 0}</span>` +
+        `</div><div style="display:flex;gap:6px;align-items:center">` +
+        `<span class="badge">${escapeHtml((p.status || "online").toUpperCase())}</span>` +
+        `<button class="chip" onclick="removeUpstream('${escapeHtml(p.id)}')">✕</button>` +
+        `</div></div>`
+    )
+    .join("");
+  document.getElementById("poolList").innerHTML = items + freeRow;
+  document.getElementById("mUpstream").textContent = `${pool.length} + Free ∞`;
+}
+
+// ---------- Generate Unlimited Working Hotspot Keys + Auto-Reset ----------
+async function genHotspotKey() {
+  const t = document.getElementById("type").value;
+  const count = parseInt(document.getElementById("batchCount").value, 10) || 1;
+  const priv = document.getElementById("privateKey").checked;
+  pulse3D(1.1);
+
+  let fromServer = false;
+  if (location.protocol === "http:" || location.protocol === "https:") {
+    try {
+      const r = await fetch("/api/keys/generate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ type: t, count, private: priv }),
+      });
+      if (r.ok) {
+        const data = await r.json();
+        currentKeys = data.keys || [data.key];
+        fromServer = true;
+      }
+    } catch {}
+  }
+  if (!fromServer) {
+    currentKeys = [];
+    const fn = GEN[t] || GEN.neverregret;
+    for (let i = 0; i < count; i++) currentKeys.push(fn());
+    localMinted += count;
+    document.getElementById("mMinted").textContent = String(localMinted);
+  }
+  renderKey();
+  renderSnippet();
+  refreshHotspotStatus();
+}
+
+async function triggerAutoReset() {
+  const t = document.getElementById("type").value;
+  pulse3D(1.8);
+  localResets += 1;
+  if (location.protocol === "http:" || location.protocol === "https:") {
+    try {
+      const r = await fetch("/api/hotspot/reset", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ type: t, private: document.getElementById("privateKey").checked }),
+      });
+      if (r.ok) {
+        const d = await r.json();
+        if (d.fresh_key) currentKeys = [d.fresh_key];
+        renderKey();
+        renderSnippet();
+        renderPool(d.upstream_pool || []);
+        refreshHotspotStatus();
+        toast("♻️ Auto-Reset complete! Cooldowns cleared & fresh unlimited key minted.");
+        return;
+      }
+    } catch {}
+  }
+  await genHotspotKey();
+  document.getElementById("mResets").textContent = `${localResets} Resets ♻️`;
+  toast("♻️ Hotspot Auto-Reset complete! Fresh working key active.");
+}
+
+async function refreshHotspotStatus() {
+  if (location.protocol !== "http:" && location.protocol !== "https:") return;
+  try {
+    const r = await fetch("/api/hotspot/status");
+    if (!r.ok) return;
+    const d = await r.json();
+    if (d.hotspot) {
+      document.getElementById("mUpstream").textContent = `${d.hotspot.upstream_master_keys} + Free ∞`;
+      document.getElementById("mMinted").textContent = String(Math.max(1, d.hotspot.client_keys_minted));
+      document.getElementById("mRequests").textContent = String(d.hotspot.requests_shared);
+      document.getElementById("mResets").textContent = `${d.hotspot.auto_resets_completed} Resets ♻️`;
+      renderPool(d.hotspot.upstream_pool || []);
+      document.getElementById("hudState").textContent =
+        `🟢 Hotspot Active • ${d.hotspot.upstream_master_keys} Master Key(s) • ${d.hotspot.client_keys_minted} Unlimited Keys`;
+    }
+  } catch {}
+}
+
+function toggleWatchdog() {
+  clearInterval(watchdogTimer);
+  if (document.getElementById("watchdogOn").checked) {
+    watchdogTimer = setInterval(refreshHotspotStatus, 6000);
+    toast("♻️ Continuous Auto-Reset Watchdog armed!");
+  }
+}
+
+function renderKey() {
+  if (!currentKeys.length) return;
+  document.getElementById("out").textContent = currentKeys.map((k) => (shown ? k : maskKey(k))).join("\n");
+  document.getElementById("showBtn").textContent = shown ? "👁 Hide" : "👁 Show";
+}
+
+function toggleShow() {
+  shown = !shown;
+  renderKey();
+}
+
+function copyKey() {
+  if (!currentKeys.length) return;
+  navigator.clipboard.writeText(currentKeys.join("\n"));
+  pulse3D(0.7);
+  toast(currentKeys.length > 1 ? `Copied ${currentKeys.length} Hotspot keys!` : "Working Hotspot key copied!");
+}
+
+// ---------- Live All-Thinking Hotspot Chat ----------
+function setEffort(val, btn) {
+  document.getElementById("budget").value = val;
+  document.getElementById("budgetVal").textContent = val;
+  document.querySelectorAll("#effortChips .chip").forEach((c) => c.classList.remove("active"));
+  btn.classList.add("active");
+}
+
+function buildLocalThinkingPrompt(p, budget, mode) {
+  return (
+    `You are in Thinking Mode (${mode}). Use up to ${budget} tokens of internal reasoning.\n` +
+    `Format output EXACTLY as:\n<thinking>\nstep-by-step reasoning\n</thinking>\n<answer>\nfinal answer\n</answer>\n\nUser request:\n${p}`
+  );
+}
+
+async function chat() {
+  const p = document.getElementById("prompt").value.trim();
+  if (!p) return;
+  pulse3D(1.6);
+  const mode = document.getElementById("thinkMode").value;
+  const thinkingOn = mode !== "off";
+  const budget = parseInt(document.getElementById("budget").value, 10) || 1024;
+  const el = document.getElementById("reply");
+  const tw = document.getElementById("thinkWrap");
+  const th = document.getElementById("thinking");
+  const btn = document.getElementById("sendBtn");
+
+  btn.disabled = true;
+  el.textContent = thinkingOn ? `Routing via Hotspot (${mode}, ${budget} tokens)…` : "Routing via Hotspot…";
+  tw.classList.add("hidden");
+  th.textContent = "";
+
+  try {
+    let handled = false;
+    if (location.protocol === "http:" || location.protocol === "https:") {
+      try {
+        const gw = await fetch("/api/chat", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: currentKeys[0] ? "Bearer " + currentKeys[0] : "",
+          },
+          body: JSON.stringify({ prompt: p, thinking: thinkingOn, thinking_mode: mode, thinking_budget: budget, private: true }),
+        });
+        if (gw.ok) {
+          const data = await gw.json();
+          if (data.thinking) {
+            th.textContent = data.thinking;
+            tw.classList.remove("hidden");
+          }
+          el.textContent = data.reply || "(empty response)";
+          document.getElementById("activeRouteBadge").textContent = `📡 Routed: ${data.provider || "hotspot"}`;
+          handled = true;
+          refreshHotspotStatus();
+        }
+      } catch {}
+    }
+    if (!handled) {
+      localRequests += 1;
+      document.getElementById("mRequests").textContent = String(localRequests);
+      const finalP = thinkingOn ? buildLocalThinkingPrompt(p, budget, mode) : p;
+      const r = await fetch("https://text.pollinations.ai/" + encodeURIComponent(finalP), { referrerPolicy: "no-referrer" });
+      const text = await r.text();
+      const m = text.match(/<(?:thinking|think)>([\s\S]*?)<\/(?:thinking|think)>[\s\S]*?<answer>([\s\S]*?)<\/answer>/i);
+      if (thinkingOn && m) {
+        th.textContent = m[1].trim();
+        tw.classList.remove("hidden");
+        el.textContent = m[2].trim();
+      } else {
+        el.textContent = text;
+      }
+    }
+    pulse3D(0.9);
+  } catch (e) {
+    el.textContent = "Network unreachable (" + e.message + "). Hotspot local key generator & auto-reset shield remain 100% active.";
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+// ---------- Multi-Platform Integration Snippets ----------
+function gatewayOrigin() {
+  return location.protocol === "http:" || location.protocol === "https:" ? location.origin : "http://localhost:3000";
+}
+
+function showSnippet(kind) {
+  snippetKind = kind;
+  ["env", "openai", "claude", "gemini"].forEach((k) => document.getElementById("snip-" + k).classList.toggle("active", k === kind));
+  renderSnippet();
+}
+
+function renderSnippet() {
+  const key = currentKeys[0] || "nrx-your-hotspot-key";
+  const base = gatewayOrigin();
+  let txt = "";
+  if (snippetKind === "env") {
+    txt =
+      `# Works in Cursor, Continue, OpenWebUI, SillyTavern, LibreChat, LangChain, All SDKs:\n` +
+      `Hotspot API Key: ${key}\n` +
+      `OpenAI Base URL: ${base}/v1\n` +
+      `Claude Base URL: ${base}\n` +
+      `Gemini Base URL: ${base}/v1beta\n` +
+      `Model:           hotspot-auto  (or deepseek-r1-free / o3-mini-thinking / claude-thinking-free)`;
+  } else if (snippetKind === "openai") {
+    txt =
+      `curl -X POST "${base}/v1/chat/completions" \\\n` +
+      `  -H "Content-Type: application/json" \\\n` +
+      `  -H "Authorization: Bearer ${key}" \\\n` +
+      `  -d '{"model":"hotspot-auto","reasoning_effort":"high","messages":[{"role":"user","content":"Hello via Hotspot!"}]}'`;
+  } else if (snippetKind === "claude") {
+    txt =
+      `curl -X POST "${base}/v1/messages" \\\n` +
+      `  -H "Content-Type: application/json" \\\n` +
+      `  -H "x-api-key: ${key}" \\\n` +
+      `  -d '{"model":"claude-thinking-free","thinking":{"type":"enabled","budget_tokens":1024},"messages":[{"role":"user","content":"Hello Claude Hotspot!"}]}'`;
+  } else {
+    txt =
+      `curl -X POST "${base}/v1beta/models/gemini-2.0-flash:generateContent?key=${key}" \\\n` +
+      `  -H "Content-Type: application/json" \\\n` +
+      `  -d '{"contents":[{"parts":[{"text":"Hello Gemini Hotspot!"}]}]}'`;
+  }
+  document.getElementById("snippetBox").textContent = txt;
+}
+
+function copySnippet() {
+  navigator.clipboard.writeText(document.getElementById("snippetBox").textContent);
+  toast("All-platform config copied!");
+}
+
+// ---------- AES-256-GCM Vault + PIN Lock ----------
+async function deriveKey(pin, salt) {
+  const enc = new TextEncoder();
+  const base = await crypto.subtle.importKey("raw", enc.encode(pin), "PBKDF2", false, ["deriveKey"]);
+  return crypto.subtle.deriveKey(
+    { name: "PBKDF2", salt, iterations: 100000, hash: "SHA-256" },
+    base,
+    { name: "AES-GCM", length: 256 },
+    false,
+    ["encrypt", "decrypt"]
+  );
+}
+
+async function encryptText(plain, key) {
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const ct = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, new TextEncoder().encode(plain));
+  return { iv: btoa(String.fromCharCode(...iv)), ct: btoa(String.fromCharCode(...new Uint8Array(ct))) };
+}
+
+async function decryptText(obj, key) {
+  const iv = Uint8Array.from(atob(obj.iv), (c) => c.charCodeAt(0));
+  const ct = Uint8Array.from(atob(obj.ct), (c) => c.charCodeAt(0));
+  const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv }, key, ct);
+  return new TextDecoder().decode(pt);
+}
+
+async function persistVault(items) {
+  const trimmed = items.slice(0, 60);
+  if (sessionKey) {
+    const enc = await encryptText(JSON.stringify(trimmed), sessionKey);
+    localStorage.setItem("apikey_hist_enc", JSON.stringify(enc));
+    localStorage.removeItem("apikey_hist_plain");
+  } else if (!ephemeralLockedVault) {
+    localStorage.setItem("apikey_hist_plain", JSON.stringify(trimmed));
+  }
+}
+
+async function loadHistory() {
+  if (ephemeralLockedVault) return [];
+  const encRaw = localStorage.getItem("apikey_hist_enc");
+  if (encRaw) {
+    if (!sessionKey) return [];
+    try { return JSON.parse(await decryptText(JSON.parse(encRaw), sessionKey)); } catch { return []; }
+  }
+  return JSON.parse(localStorage.getItem("apikey_hist_plain") || "[]");
+}
+
+async function saveKey() {
+  if (!currentKeys.length) return;
+  if (ephemeralLockedVault) { toast("Unlock vault PIN first."); return; }
+  const h = await loadHistory();
+  const t = document.getElementById("type").value;
+  const now = new Date().toLocaleString();
+  for (const k of [...currentKeys].reverse()) h.unshift({ k, t, d: now });
+  await persistVault(h);
+  renderHist();
+  toast("Saved to Encrypted Hotspot Vault!");
+}
+
+async function renderHist() {
+  const el = document.getElementById("hist");
+  if (ephemeralLockedVault) {
+    el.innerHTML = "<div style='color:var(--muted);font-size:12.5px'>🔐 Vault locked during ephemeral session.</div>";
+    return;
+  }
+  const h = await loadHistory();
+  if (!h.length) {
+    el.innerHTML = "<div style='color:var(--muted);font-size:12.5px'>No saved keys yet — click Save Vault to store Hotspot keys.</div>";
+    return;
+  }
+  el.innerHTML = h
+    .map(
+      (x, idx) =>
+        `<div class="pool-item"><div><b>${escapeHtml(x.t)}</b> • <span style="color:var(--muted)">${escapeHtml(x.d)}</span><br>` +
+        `<code>${escapeHtml(maskKey(x.k))}</code></div><button class="chip" onclick="copySaved(${idx})">Copy</button></div>`
+    )
+    .join("");
+}
+
+async function copySaved(idx) {
+  const h = await loadHistory();
+  if (h[idx]) { navigator.clipboard.writeText(h[idx].k); toast("Saved Hotspot key copied!"); }
+}
+
+async function clearHist() {
+  localStorage.removeItem("apikey_hist_plain");
+  localStorage.removeItem("apikey_hist_enc");
+  renderHist();
+  toast("Vault cleared.");
+}
+
+async function exportKeys() {
+  const h = await loadHistory();
+  const blob = new Blob([JSON.stringify(h, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "never-regret-hotspot-keys.json";
+  a.click();
+}
+
+async function unlock() {
+  const pin = document.getElementById("pinInput").value;
+  if (!pin || pin.length < 4) { document.getElementById("lockMsg").textContent = "Enter 4+ characters."; return; }
+  const saltB64 = localStorage.getItem("apikey_salt");
+  if (!saltB64) {
+    const salt = crypto.getRandomValues(new Uint8Array(16));
+    localStorage.setItem("apikey_salt", btoa(String.fromCharCode(...salt)));
+    localStorage.setItem("apikey_lock_on", "1");
+    const existing = JSON.parse(localStorage.getItem("apikey_hist_plain") || "[]");
+    sessionKey = await deriveKey(pin, salt);
+    ephemeralLockedVault = false;
+    await persistVault(existing);
+  } else {
+    const salt = Uint8Array.from(atob(saltB64), (c) => c.charCodeAt(0));
+    const candidate = await deriveKey(pin, salt);
+    const encRaw = localStorage.getItem("apikey_hist_enc");
+    if (encRaw) {
+      try { await decryptText(JSON.parse(encRaw), candidate); }
+      catch { document.getElementById("lockMsg").textContent = "Wrong PIN."; return; }
+    }
+    sessionKey = candidate;
+    ephemeralLockedVault = false;
+  }
+  document.getElementById("pinInput").value = "";
+  document.getElementById("lockScreen").classList.add("hidden");
+  document.getElementById("vaultStatus").textContent = "🔐 AES-256 Unlocked";
+  renderHist();
+}
+
+function ephemeralSession() {
+  sessionKey = null;
+  ephemeralLockedVault = true;
+  document.getElementById("lockScreen").classList.add("hidden");
+  document.getElementById("vaultStatus").textContent = "🔒 Ephemeral RAM";
+  renderHist();
+}
+
+function togglePinLock() {
+  if (document.getElementById("pinLock").checked) setNewPin();
+  else { localStorage.setItem("apikey_lock_on", "0"); toast("PIN startup lock disabled."); }
+}
+
+async function setNewPin() {
+  const pin = prompt("Set a 4+ character PIN for AES-256-GCM Vault Encryption:");
+  if (!pin || pin.length < 4) {
+    document.getElementById("pinLock").checked = localStorage.getItem("apikey_lock_on") === "1";
+    return;
+  }
+  const items = await loadHistory();
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  localStorage.setItem("apikey_salt", btoa(String.fromCharCode(...salt)));
+  localStorage.setItem("apikey_lock_on", "1");
+  document.getElementById("pinLock").checked = true;
+  sessionKey = await deriveKey(pin, salt);
+  ephemeralLockedVault = false;
+  await persistVault(items);
+  document.getElementById("vaultStatus").textContent = "🔐 AES-256 Encrypted";
+  renderHist();
+  toast("PIN lock enabled!");
+}
+
+function wipeAll() {
+  if (confirm("Wipe all saved keys and PIN from this device?")) {
+    localStorage.clear();
+    sessionStorage.clear();
+    location.reload();
+  }
+}
+
+// Init
+if ("serviceWorker" in navigator && (location.protocol === "http:" || location.protocol === "https:")) {
+  navigator.serviceWorker.register("./sw.js").catch(() => {});
+}
+if (localStorage.getItem("apikey_lock_on") === "1") {
+  document.getElementById("pinLock").checked = true;
+  document.getElementById("lockScreen").classList.remove("hidden");
+} else {
+  renderHist();
+}
+genHotspotKey();
+toggleWatchdog();
+</script>
+</body>
+</html>

@@ -1,17 +1,11 @@
-# Android App v1.2 — Private AI Key Generator + All Thinking (Kotlin + Jetpack Compose)
+# Android App (APK) — Never regret like your x girlfriend
 
-Features:
-- **100% Offline Private Key Generator** (`generic`, `openai`, `deepseek`, `anthropic`, `gemini`, `groq`, `openrouter`, `xai`, `perplexity`, `uuid`)
-- **All Thinking Modes** (`step-by-step`, `deep-think`, `verify`, `reflect`, plus adjustable token budget)
-- **Private Zero-Trace Mode** (RAM-only by default, zero ads, zero analytics)
-- **Screenshot & Screen-Recording Shield** (`FLAG_SECURE` enabled by default)
-- **PIN Lock + AES-256-GCM Encrypted Vault** (`PBKDF2WithHmacSHA256`, 100,000 iterations)
+**Design by Umesh Chaudhary • Since 2026-12-28 • From Nepal 🇳🇵 • utharu08@gmail.com**
 
-## Build & Run
+## Automatic Cloud APK Conversion (GitHub Actions)
+- Workflow: `.github/workflows/android-apk.yml`
+- Builds signed `Never-regret-like-your-x-girlfriend-release-signed.apk` + `debug.apk`, uploads them as **GitHub Actions Artifacts**, and publishes direct-download `.apk` files to **GitHub Releases** (`latest-apk`).
 
-Requirements: Android Studio Hedgehog+, JDK 17, Android SDK 34.
-Open `android/` in Android Studio and press **Run**, or build from terminal:
-
-```bash
-cd android && ./gradlew assembleDebug
-```
+## Local Build
+- Requirements: JDK 17, Android SDK 34, Gradle 8.9+ (or Android Studio Ladybug/Hedgehog+).
+- Run `./scripts/build_apk.sh` from repo root, or open `android/` in Android Studio → **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
