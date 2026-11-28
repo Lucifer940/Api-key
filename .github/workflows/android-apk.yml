@@ -24,18 +24,29 @@ jobs:
           cp web/index.html android/app/src/main/assets/index.html
 
       - name: Set up JDK 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: "17"
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+      - name: Configure Android SDK 34 & Licenses
+        run: |
+          SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          echo "ANDROID_HOME=$SDK_ROOT" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK_ROOT" >> "$GITHUB_ENV"
+          echo "sdk.dir=$SDK_ROOT" > android/local.properties
+          SDKMANAGER=$(find "$SDK_ROOT" -name sdkmanager | head -n 1)
+          if [ -n "$SDKMANAGER" ]; then
+            yes | "$SDKMANAGER" --licenses >/dev/null || true
+            "$SDKMANAGER" "platforms;android-34" "build-tools;34.0.0" >/dev/null
+          fi
 
-      - name: Set up Gradle 8.9
-        uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: "8.9"
+      - name: Install Gradle 8.9
+        run: |
+          curl -fsSL https://services.gradle.org/distributions/gradle-8.9-bin.zip -o /tmp/gradle.zip
+          sudo mkdir -p /opt/gradle-dist
+          sudo unzip -q -o /tmp/gradle.zip -d /opt/gradle-dist
+          echo "/opt/gradle-dist/gradle-8.9/bin" >> "$GITHUB_PATH"
 
       - name: Prepare Android Release Signing Keystore
         env:
@@ -60,9 +71,16 @@ jobs:
           KEY_ALIAS: ${{ secrets.KEY_ALIAS || 'neverregret' }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD || 'neverregret2026' }}
         run: |
-          gradle -p android assembleDebug assembleRelease --no-daemon --stacktrace
+          set +e
+          gradle -p android assembleDebug assembleRelease --no-daemon --stacktrace 2>&1 | tee /tmp/gradle-build.log
+          STATUS=${PIPESTATUS[0]}
+          if [ "$STATUS" -ne 0 ]; then
+            ERR_MSG=$(grep -E "e: |FAILURE:|What went wrong:|^\* " -A 4 /tmp/gradle-build.log | tail -n 30 | tr '\n' ' ')
+            echo "::error title=Gradle APK Build Failed::$ERR_MSG"
+            exit "$STATUS"
+          fi
 
-      - name: Package APK outputs & checksums
+      - name: Package APK outputs & SHA-256 checksums
         run: |
           mkdir -p dist-apk
           cp android/app/build/outputs/apk/release/*.apk dist-apk/Never-regret-like-your-x-girlfriend-release-signed.apk
@@ -73,10 +91,10 @@ jobs:
           {
             echo "## 📱 Android APK Build Complete"
             echo ""
-            echo "**App:** Never regret like your x girlfriend"
-            echo "**Design by:** Umesh Chaudhary (Since 2026-12-28 • From Nepal 🇳🇵 • utharu08@gmail.com)"
+            echo "- **App:** Never regret like your x girlfriend"
+            echo "- **Design by:** Umesh Chaudhary (Since 2026-12-28 • From Nepal 🇳🇵 • utharu08@gmail.com)"
             echo ""
-            echo "### Built APK Files"
+            echo "### Generated Installable APKs"
             echo '```'
             ls -lh *.apk
             cat SHA256SUMS.txt
