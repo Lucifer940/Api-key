@@ -1,0 +1,9 @@
+{
+  "name": "apikey-sdk",
+  "version": "1.0.0",
+  "description": "Free unlimited AI API key generator — zero deps",
+  "main": "keygen.js",
+  "scripts": { "test": "node keygen.js" },
+  "license": "MIT",
+  "engines": { "node": ">=16" }
+}

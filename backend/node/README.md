@@ -1,0 +1,1 @@
+# Node Gateway\n\nZero deps. Run: `node server.js` — no `npm install` needed.\n
