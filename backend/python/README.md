@@ -1,0 +1,1 @@
+# Python Gateway\n\nRun: `python3 main.py` (no pip needed).\n

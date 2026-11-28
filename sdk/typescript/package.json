@@ -1,0 +1,6 @@
+{
+  "name": "apikey-sdk-ts",
+  "version": "1.0.0",
+  "main": "keygen.ts",
+  "license": "MIT"
+}

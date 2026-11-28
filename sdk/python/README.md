@@ -1,0 +1,1 @@
+# Python SDK\n\n```python\nfrom keygen import generate_any\nprint(generate_any('openai'))  # sk-...\n```\n\nRun: `python3 keygen.py`\n

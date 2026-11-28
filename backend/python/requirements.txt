@@ -1,0 +1,3 @@
+# Optional only — stdlib works without these:
+# fastapi
+# uvicorn

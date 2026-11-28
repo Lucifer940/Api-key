@@ -1,0 +1,22 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: python3 sdk/python/keygen.py && python3 scripts/generate_key.py deepseek --count 2 --mask
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: node sdk/javascript/keygen.js
+      - run: |
+          node backend/node/server.js &
+          SERVER_PID=$!
+          sleep 2
+          curl -fsS http://127.0.0.1:3000/health
+          curl -fsS http://127.0.0.1:3000/v1/models
+          curl -fsS -X POST http://127.0.0.1:3000/api/keys/generate -H 'Content-Type: application/json' -d '{"type":"deepseek","private":true}'
+          kill $SERVER_PID
+      - run: g++ -std=c++17 -o /tmp/k sdk/cpp/keygen.cpp && /tmp/k

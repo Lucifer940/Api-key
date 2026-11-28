@@ -1,0 +1,25 @@
+# Env & secrets
+.env
+.env.local
+*.key
+*.pem
+# Node
+node_modules/
+dist/
+build/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Android
+android/.gradle/
+android/app/build/
+*.iml
+local.properties
+# OS
+.DS_Store
+Thumbs.db
+# IDE
+.vscode/
+.idea/

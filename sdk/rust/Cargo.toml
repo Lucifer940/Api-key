@@ -1,0 +1,9 @@
+[package]
+name = "apikey-keygen"
+version = "1.0.0"
+edition = "2021"
+description = "Free unlimited AI API key generator"
+license = "MIT"
+
+[dependencies]
+rand = "0.8"
